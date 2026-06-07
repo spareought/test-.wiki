@@ -43,3 +43,17 @@
 | `GET` | /management/transactions |isplay transaction history and activity records page| Librarian or admin role | HTML |
 | `GET` | /management/overdue | Display overdue items and fines page | Requires Librarian or admin role | HTML |
 | `POST` | /management/overdue | Process overdue-item actions | Requires Librarian or admin role | HTML Fragment|
+
+### Response Type Notes 
+|Response Type| Meaning|
+|---|---|
+|HTML|Returns a complete web page|
+|HTML Fragment|Returns only part of a page, usually to update a section without reloading the entire page|
+|Redirect|Sends the user to a different page after an action completes|
+|Refresh|Reloads the current page to display updated information|
+|Static File|Returns a CSS file, JavaScript file, image, or other asset|
+|HTML / Redirect|Returns a page in some situations and redirects in others|
+|HTML / HTML Fragment|Returns either a complete page or only a portion of a page depending on how the request was made|
+|Redirect / HTML|Redirects on success but re-displays a page with validation errors when the action fails|
+|HTML Fragment / Redirect|Updates part of the current page or redirects the user|
+|HTML Fragment / Refresh / Redirect|May update part of the page, refresh the current page, or redirect the user|
