@@ -16,9 +16,11 @@
 | Method | Path | Purpose | Authorization required | Response |
 |---|---|---|---|---|
 | `GET` | `/` | Display the home page | — | HTML |
-| `GET` | `/` | Display the home page | — | HTML |
-| `GET` | `/` | Display the home page | — | HTML |
-| `GET` | `/` | Display the home page | — | HTML |
+| `GET` | `/search` | Search the library catalog | — | HTML |
+| `GET` | `/help` | Display help information page | — | HTML |
+| `GET` | `/blog` | Display the blog page | — | HTML |
+| `GET` | `/blog/{id}` | Display a specific blog post | — | HTML |
+| `GET` | `/books/{id}` | Display information about a book | — | HTML |
 
 
 ## Management 
