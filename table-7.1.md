@@ -12,6 +12,15 @@
 |`GET`|`/user/fines`| Display user fines page| User must be logged in | HTML| 
 |`GET`|`/user/saved`| Display user saved page| User must be logged in | HTML| 
 
+## Service
+| Method | Path | Purpose | Authorization required | Response |
+|---|---|---|---|---|
+| `GET` | `/` | Display the home page | — | HTML |
+| `GET` | `/` | Display the home page | — | HTML |
+| `GET` | `/` | Display the home page | — | HTML |
+| `GET` | `/` | Display the home page | — | HTML |
+
+
 ## Management 
 | Method | Path | Purpose | Authorization required | Response |
 |---|---|---|---|---|
