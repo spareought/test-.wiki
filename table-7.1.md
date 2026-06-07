@@ -15,3 +15,5 @@
 ## Management 
 | Method | Path | Purpose | Auth | Response |
 |---|---|---|---|---|
+| `GET` | /management | Render management home page | Requires Librarian or admin role | HTML page |
+| `GET` | /management/books/add | Render management home page | Requires Librarian or admin role | HTML page |
