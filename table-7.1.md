@@ -19,6 +19,10 @@
 | `GET` | /management/books/add | Render add book search page | Requires Librarian role or higher| HTML page |
 | `POST` | /management/books/add | Runs a google books search and display matching results | Requires Librarian role or higher| HTML fragment  |
 | `PUT` | /management/books/add | Adds a google book to the library's local DB| Requires Librarian role or higher| HTML fragment |
-| `GET` | /management/books/:Id| Render book metadata edit page| Requires Librarian or admin role | HTML |
-| `PUT` | /management/books/:Id| fetches metadata from Google Books and overwrite local record in DB| Requires Librarian or admin role | HTML Fragment/Refresh/Redirect |
-| `patch` | /management/books/:Id| updates edits from the metadata form| Requires Librarian or admin role | Redirect |
+| `GET` | /management/books/{id}| Render book metadata edit page| Requires Librarian or admin role | HTML |
+| `PUT` | /management/books/{id}| fetches metadata from Google Books and overwrite local record in DB| Requires Librarian or admin role | HTML Fragment/Refresh/Redirect |
+| `patch` | /management/books/{id}| updates edits from the metadata form| Requires Librarian or admin role | Redirect |
+| `GET` | /management/books/{id}/copies | Display all copies of a book | Requires Librarian or admin role | HTML |
+| `POST` | /management/books/{id}/copies | Add new book copy and refresh the copies list | Requires Librarian or admin role | HTML fragment |
+| `GET` | /management/books/{id}/copies/{copyId} | Display details for a specific copy | Requires Librarian or admin role | HTML |
+| `POST` | /management/books/{id}/copies/{copyId} | Delete a copy or load additional history records | Requires Librarian or admin role | HTML Fragment / Redirect |
