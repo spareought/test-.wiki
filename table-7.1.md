@@ -7,6 +7,11 @@
 | `POST` | `/user/register` | Process registration form and create a new account.| — | redirect/HTML page |
 |`GET`|`/user`|Render user account page | User must be logged in | HTML| 
 |`GET`|`/user/dashboard`| Render user dashboard page| User must be logged in | HTML| 
-|`GET`|`/user/loans`| Render user loan page| User must be logged in | Redirect/HTML| 
-|`GET`|`/user/holds`| Render user holds page| User must be logged in | Redirect/HTML| 
-|`GET`|`/user/fines`| Render user fines page| User must be logged in | Redirect/HTML| 
+|`GET`|`/user/loans`| Render user loan page| User must be logged in | HTML| 
+|`GET`|`/user/holds`| Render user holds page| User must be logged in | HTML| 
+|`GET`|`/user/fines`| Render user fines page| User must be logged in | HTML| 
+|`GET`|`/user/saved`| Render user saved page| User must be logged in | HTML| 
+
+## Management 
+| Method | Path | Purpose | Auth | Response |
+|---|---|---|---|---|
